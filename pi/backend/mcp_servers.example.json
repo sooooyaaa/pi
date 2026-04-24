@@ -1,0 +1,14 @@
+{
+  "servers": [
+    {
+      "name": "example",
+      "command": "python",
+      "args": ["path/to/your_mcp_server.py"],
+      "cwd": "..",
+      "env": {},
+      "enabled": false,
+      "startup_timeout_seconds": 8,
+      "tool_timeout_seconds": 30
+    }
+  ]
+}

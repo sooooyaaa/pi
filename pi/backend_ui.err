@@ -1,0 +1,25 @@
+INFO:     Started server process [70704]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55828 - "WebSocket /ws/sess_84b4899eafce" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:58424 - "WebSocket /ws/sess_84b4899eafce" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:65419 - "WebSocket /ws/sess_80b3bf5502a9" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:52566 - "WebSocket /ws/sess_84b4899eafce" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:57690 - "WebSocket /ws/sess_80b3bf5502a9" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:54318 - "WebSocket /ws/sess_84b4899eafce" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:59921 - "WebSocket /ws/sess_80b3bf5502a9" [accepted]
+INFO:     connection open
+INFO:     connection closed

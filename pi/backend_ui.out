@@ -1,0 +1,13 @@
+INFO:     127.0.0.1:56938 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63993 - "GET /sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63993 - "GET /sessions/sess_84b4899eafce HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62576 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62000 - "GET /sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62000 - "GET /sessions/sess_84b4899eafce HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53133 - "OPTIONS /sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53133 - "POST /sessions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53133 - "GET /sessions/sess_80b3bf5502a9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64829 - "GET /sessions/sess_84b4899eafce HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64829 - "GET /sessions/sess_80b3bf5502a9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54451 - "GET /sessions/sess_84b4899eafce HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54451 - "GET /sessions/sess_80b3bf5502a9 HTTP/1.1" 200 OK
